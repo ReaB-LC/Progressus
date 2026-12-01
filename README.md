@@ -6,9 +6,9 @@
 
 **Um peregrino. Quatro jogadores. Cada um de vocês é uma parte da alma dele, e só a Vontade pode movê-lo.**
 
-*Progressus* é um jogo cooperativo de jornada para 1 a 4 jogadores, inspirado em *O Peregrino*, de John Bunyan (1678). Em vez de heróis separados, o grupo controla um único peão: cada jogador é uma faculdade da alma do peregrino (Entendimento, Vontade, Consciência ou Afetos). Um baralho que vocês não controlam decide quanto rende cada ação, as encruzilhadas são decididas pelo estado do peregrino e não pela escolha do grupo, e o relógio corre. O peregrino sempre chega. A questão é como.
+*Progressus* é um jogo cooperativo de jornada para 1 a 4 jogadores, inspirado em *O Peregrino*, de John Bunyan (1678). Ele pega mecânicas que você já conhece e as vira do avesso: em vez de heróis separados, o grupo controla um único peão: cada jogador é uma faculdade da alma do peregrino (Entendimento, Vontade, Consciência ou Afetos). Um baralho que vocês não controlam decide quanto rende cada ação, as encruzilhadas são decididas pelo estado do peregrino e não pela escolha do grupo, e o relógio corre. O peregrino sempre chega. A questão é como.
 
-Cada regra tem uma fonte: o manual termina com o capítulo «À luz da Palavra», que mostra o texto da Escritura e da fé reformada histórica por trás de cada mecânica.
+Cada regra tem uma origem: o manual termina com o capítulo «Por trás da mecânica», que mostra de onde vem cada mecânica, no livro de Bunyan, na história e na Escritura.
 
 Primeiro jogo da [Lucerna Games](https://lucernagames.com). Edições previstas em português, inglês e espanhol.
 

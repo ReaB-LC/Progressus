@@ -1,6 +1,6 @@
 # Progressus – Registro na Ludopedia (PT-BR) – v3 (01/12/2026)
 
-Mudanças em relação à v2: texto reescrito pela diretriz de comunicação D7 (mecânica primeiro, tema dito com clareza); idade 14+; relógio de chegada da v0.14 (rodadas 25 e 30); episódios da Parte II retirados (ficam para a expansão); ilustrador creditado; declaração de IA padrão. O Rene reescreve a descrição na própria voz antes de enviar.
+Mudanças em relação à v2: texto reescrito pela diretriz de comunicação D7 (uma nova experiência de jogo com mecânicas conhecidas; tema dito com clareza, sem o tema Religião); capítulo do manual renomeado «Por trás da mecânica»; idade 14+; relógio de chegada da v0.14 (rodadas 25 e 30); episódios da Parte II retirados (ficam para a expansão); ilustrador creditado; declaração de IA padrão. O Rene reescreve a descrição na própria voz antes de enviar.
 
 ## Campos
 | Campo | Valor |
@@ -15,13 +15,13 @@ Mudanças em relação à v2: texto reescrito pela diretriz de comunicação D7 
 | Idade mínima | 14+ |
 | Tempo de jogo | 60–90 min *(estimativa das simulações; confirmar nos playtests)* |
 | Mecânicas (conferir os nomes exatos na lista da Ludopedia) | Cooperativo · Solo · Poderes Variáveis · Movimento em Trilha · Eventos · Comunicação Limitada · Ação Simultânea · Gerenciamento de Mão *(conferir as duas últimas com as regras finais)* |
-| Temas / Domínios | Aventura · Literatura · Religião |
+| Temas / Domínios | Aventura · Literatura |
 
 ## Descrição
 
 **Um peregrino. Quatro jogadores. Cada um de vocês é uma parte da alma dele, e só a Vontade pode movê-lo.**
 
-*Progressus* é um jogo cooperativo de jornada para 1 a 4 jogadores, inspirado na alegoria clássica *O Peregrino*, de John Bunyan (1678).
+*Progressus* é um jogo cooperativo de jornada para 1 a 4 jogadores, inspirado na alegoria clássica *O Peregrino*, de John Bunyan (1678). Ele pega mecânicas que você já conhece (cooperativo, gestão de recursos, movimento em trilha) e as vira do avesso numa experiência de jogo que você ainda não viveu.
 
 Não há heróis separados. O grupo inteiro guia um único peão, o peregrino Cristão, da Cidade da Destruição até a Cidade Celestial, e cada jogador assume uma faculdade da alma dele. Só a **Vontade** pode movê-lo. O **Entendimento** lê o caminho à frente, a **Consciência** guarda as Promessas e responde ao Acusador, e os **Afetos** curam as feridas das outras faculdades. Cada faculdade tem as próprias habilidades e a própria trilha de dano, e o peregrino só avança bem quando as quatro trabalham juntas.
 
@@ -33,7 +33,7 @@ O peregrino sempre chega. A questão é como. Cada desvio, cada noite no Castelo
 
 O caminho passa pelo Pântano do Desânimo, pela Cruz, pelo Monte Dificuldade, pelo Palácio Belo, pelo Vale da Sombra da Morte, pela Feira da Vaidade, pelas Montanhas Deleitosas e pelo Rio da Morte. O baralho **Crônica**, em ordem fixa, conta a história, enquanto os baralhos de Etapa, as Salas e os Montes mudam a cada partida. No caminho, o peregrino pode receber na Cruz o Rolo, as Vestes e a Marca, vestir a Armadura e caminhar com Fiel e Esperançoso.
 
-Cada regra tem uma fonte. O manual termina com **"À luz da Palavra"**, um capítulo que mostra, mecânica por mecânica, o texto da Escritura e da fé reformada histórica que está por trás dela.
+Cada regra tem uma origem. O manual termina com **"Por trás da mecânica"**, um capítulo que mostra, mecânica por mecânica, de onde ela vem: no livro de Bunyan, na história e na Escritura.
 
 Design, regras e textos: Rene Abdon Santos. Ilustração: Luiz Gustavo Paulino. Revisão teológica: Pr. Evandro Junior. Ferramentas de IA foram usadas apenas como apoio na revisão, tradução e diagramação.
 
@@ -46,4 +46,4 @@ Design, regras e textos: Rene Abdon Santos. Ilustração: Luiz Gustavo Paulino. 
 - Confirmar o tempo de jogo depois dos playtests.
 - Citações: ACF, igual ao manual (2 Pe 1.11; Mt 25.21; 1 Co 3.15).
 - Imagem principal: logo com faixa e subtítulo em PT (`logos/Progressus_logo_faixa_PT_*`), nunca arte de IA. Fotos de componentes com a legenda «Protótipo – arte provisória gerada por IA».
-- Manter o tema **Religião**: a diretriz é começar pela mecânica, não esconder o tema.
+- Não marcar o tema **Religião** (decisão de 01/12/2026): jogos como Golem são classificados pelo tema e pela fonte, não como religiosos. A descrição continua citando a fonte com clareza. A comunidade ou a moderação podem sugerir outras classificações depois; isso não depende de nós.
