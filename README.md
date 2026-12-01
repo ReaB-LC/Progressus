@@ -4,19 +4,23 @@
 
 # Progressus
 
-**O peregrino sempre chega à Cidade Celestial. A questão é como.**
+**Um peregrino. Quatro jogadores. Cada um de vocês é uma parte da alma dele, e só a Vontade pode movê-lo.**
 
-*Progressus* é um jogo cooperativo de jornada para 1 a 4 jogadores, a partir de 12 anos, baseado em *O Peregrino*, de John Bunyan (1678). Os jogadores não controlam heróis diferentes: cada um cuida de uma faculdade da alma de Cristão (Entendimento, Vontade, Consciência ou Afetos) e, juntos, levam o peregrino da Cidade da Destruição até a Cidade Celestial. A Graça chega pelos meios que Deus ordenou, mas sopra onde quer (Jo 3.8).
+*Progressus* é um jogo cooperativo de jornada para 1 a 4 jogadores, inspirado em *O Peregrino*, de John Bunyan (1678). Em vez de heróis separados, o grupo controla um único peão: cada jogador é uma faculdade da alma do peregrino (Entendimento, Vontade, Consciência ou Afetos). Um baralho que vocês não controlam decide quanto rende cada ação, as encruzilhadas são decididas pelo estado do peregrino e não pela escolha do grupo, e o relógio corre. O peregrino sempre chega. A questão é como.
+
+Cada regra tem uma fonte: o manual termina com o capítulo «À luz da Palavra», que mostra o texto da Escritura e da fé reformada histórica por trás de cada mecânica.
 
 Primeiro jogo da [Lucerna Games](https://lucernagames.com). Edições previstas em português, inglês e espanhol.
 
 | | |
 |---|---|
 | Jogadores | 1–4 (cooperativo e solo) |
-| Idade | 12+ |
-| Duração | 45–90 min (provisório, em medição nos testes) |
+| Idade | 14+ |
+| Duração | 60–90 min (estimativa, em medição nos testes) |
 | Complexidade | 2,5–3 de 5 (estimativa) |
 | Situação | Protótipo jogável · teste de mesa |
+
+Design, regras e textos: Rene Abdon Santos. Ilustração: Luiz Gustavo Paulino. Revisão teológica: Pr. Evandro Junior. Ferramentas de IA foram usadas apenas como apoio na revisão, tradução e diagramação.
 
 ## Conteúdo do repositório
 
@@ -30,7 +34,7 @@ Primeiro jogo da [Lucerna Games](https://lucernagames.com). Edições previstas 
 
 ## Arte provisória
 
-Toda a arte atual é provisória: foi gerada por IA e serve apenas como direção de arte. As ilustrações finais serão feitas por artistas humanos.
+Toda a arte atual do protótipo é provisória: foi gerada por IA e serve apenas como direção de arte. As ilustrações finais, no estilo das gravuras do século XVII com guache, estão sendo feitas à mão por Luiz Gustavo Paulino.
 
 ## Teste o Progressus
 
